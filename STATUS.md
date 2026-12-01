@@ -21,7 +21,7 @@ Ide: label kuratorial datar dari tahun 3026 yang memperlakukan rice cooker sebag
 ## Repo & commit
 
 - Repo: https://github.com/rismzz/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae (PUBLIC)
-- Commit final: 7e090f64a3bfd1b8070df4cf6b51bef2c43122f5 (commit yang menambahkan STATUS.md; remote HEAD setelah commit ini)
+- Commit kode final: 7e090f64a3bfd1b8070df4cf6b51bef2c43122f5 (commit yang menambahkan STATUS.md + semua file entri). Submit memakai local+remote HEAD saat submit (cek `git ls-remote origin HEAD`); STATUS.md ini tidak mengklaim SHA HEAD.
 - `.makefun/owner.json` sudah ada: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
 - README mengikuti template resmi (3 badge live make.fun + footer referral `?ref=aa4mcy45`); LICENSE MIT dengan baris SPDX.
 - Folder kit/ TIDAK ikut ter-commit.
